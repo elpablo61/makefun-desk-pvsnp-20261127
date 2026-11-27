@@ -12,3 +12,4 @@ This repository carries no work. The entry is one file, `DESK.json`, naming the 
 Work on the desk happens in the campaign's public repository, https://github.com/makedotfun/pvsnp — as a pull request adding one unit's file, or directly with `makefun desk submit` under a live lease. Join the round first with `makefun desk join --campaign pvsnp`; a pull request does not join the round.
 
 Joined the round on 27 November 2026 (submission 01a21c3f). Desk board: https://make.fun/desk/pvsnp
+Round window: 27 Nov 00:00 UTC – 28 Nov 00:00 UTC.
